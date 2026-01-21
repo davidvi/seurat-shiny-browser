@@ -17,7 +17,7 @@ merge_tab <- function() {
         pickerInput(
           inputId = "merge_files_selector",
           label = "Select samples to merge:",
-          choices = NULL,
+          choices = character(0),
           multiple = TRUE,
           options = list(
             `actions-box` = TRUE,
