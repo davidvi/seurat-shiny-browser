@@ -8,7 +8,7 @@ observeEvent(input$merge_folder_selector, {
   merge_files <- get_rds_files(merge_folder)
   
   # Update the merge files selector
-  updatePickerInput(session, "merge_files_selector", choices = merge_files)
+  updateSelectInput(session, "merge_files_selector", choices = merge_files)
   
   message("Updated merge file list for folder: ", merge_folder, ", found ", length(merge_files), " files")
 })

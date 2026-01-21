@@ -14,15 +14,12 @@ merge_tab <- function() {
       ),
       column(6,
         h4("Available samples in folder"),
-        pickerInput(
+        selectInput(
           inputId = "merge_files_selector",
           label = "Select samples to merge:",
           choices = character(0),
           multiple = TRUE,
-          options = list(
-            `actions-box` = TRUE,
-            `selected-text-format` = "count > 2"
-          )
+          selectize = TRUE
         )
       )
     ),
