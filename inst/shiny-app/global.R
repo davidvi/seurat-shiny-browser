@@ -11,6 +11,9 @@ suppressPackageStartupMessages({
   library(future)
 })
 
+# Set future globals max size to 100 GB for large Seurat objects
+options(future.globals.maxSize = 100 * 1024^3)
+
 # load data
 # Get the data folder path from options or use a default
 if (!is.null(getOption("seurat_browser_data_folder"))) {
