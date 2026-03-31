@@ -100,7 +100,7 @@ observeEvent(input$load_button, {
       rv$cluster_names <- levels(Idents(rv$sample))
       
       # Make sure delete cluster selector is updated
-      updatePickerInput(session, "delete_cluster_selector", choices = rv$cluster_names)
+      updateSelectInput(session, "delete_cluster_selector", choices = rv$cluster_names)
     } else {
       rv$cluster_names <- c()
     }
@@ -232,7 +232,7 @@ observeEvent(input$load_raw_button, {
       
       # Set cluster names to empty since the data hasn't been clustered yet
       rv$cluster_names <- c()
-      updatePickerInput(session, "delete_cluster_selector", choices = rv$cluster_names)
+      updateSelectInput(session, "delete_cluster_selector", choices = rv$cluster_names)
       
       # Clear previously computed markers
       rv$markers <- NULL

@@ -443,8 +443,8 @@ autoNameServer <- function(input, output, session, values, singleR_values) {
       values$cluster_names <- levels(Idents(seurat_obj))
       
       # Update all cluster selectors
-      updatePickerInput(session, "cluster_name_selector", choices = values$cluster_names)
-      updatePickerInput(session, "delete_cluster_selector", choices = values$cluster_names)
+      updateSelectInput(session, "cluster_name_selector", choices = values$cluster_names)
+      updateSelectInput(session, "delete_cluster_selector", choices = values$cluster_names)
       updateSelectInput(session, "cluster_name_selector_analyze", choices = values$cluster_names)
       updateSelectInput(session, "first_cluster_name_selector", choices = values$cluster_names)
       updateSelectInput(session, "second_cluster_name_selector", choices = values$cluster_names)
@@ -507,8 +507,8 @@ autoNameServer <- function(input, output, session, values, singleR_values) {
       values$cluster_names <- levels(Idents(seurat_obj))
       
       # Update all cluster selectors
-      updatePickerInput(session, "cluster_name_selector", choices = values$cluster_names)
-      updatePickerInput(session, "delete_cluster_selector", choices = values$cluster_names)
+      updateSelectInput(session, "cluster_name_selector", choices = values$cluster_names)
+      updateSelectInput(session, "delete_cluster_selector", choices = values$cluster_names)
       updateSelectInput(session, "cluster_name_selector_analyze", choices = values$cluster_names)
       updateSelectInput(session, "first_cluster_name_selector", choices = values$cluster_names)
       updateSelectInput(session, "second_cluster_name_selector", choices = values$cluster_names)
@@ -549,8 +549,8 @@ autoNameServer <- function(input, output, session, values, singleR_values) {
         values$cluster_names <- levels(Idents(seurat_obj))
         
         # Update all cluster selectors
-        updatePickerInput(session, "cluster_name_selector", choices = values$cluster_names)
-        updatePickerInput(session, "delete_cluster_selector", choices = values$cluster_names)
+        updateSelectInput(session, "cluster_name_selector", choices = values$cluster_names)
+        updateSelectInput(session, "delete_cluster_selector", choices = values$cluster_names)
         updateSelectInput(session, "cluster_name_selector_analyze", choices = values$cluster_names)
         updateSelectInput(session, "first_cluster_name_selector", choices = values$cluster_names)
         updateSelectInput(session, "second_cluster_name_selector", choices = values$cluster_names)
