@@ -7,15 +7,12 @@ edit_tab <- function() {
       column(4,
         wellPanel(
           h3("Rename clusters"),
-          pickerInput(
+          selectInput(
             inputId = "cluster_name_selector",
             label = "Select clusters to rename:",
             choices = cluster_names,
             multiple = TRUE,
-            options = list(
-              `actions-box` = TRUE,
-              `selected-text-format` = "count > 2"
-            )
+            selectize = TRUE
           ),
           textInput(
             inputId = "new_cluster_name",
@@ -44,15 +41,12 @@ edit_tab <- function() {
           h3("Delete clusters"),
           div(
             style = "background-color: #ffeeee; padding: 15px; border-radius: 4px; border-left: 4px solid #dc3545;",
-            pickerInput(
+            selectInput(
               inputId = "delete_cluster_selector",
               label = "Select clusters to delete:",
               choices = cluster_names,
               multiple = TRUE,
-              options = list(
-                `actions-box` = TRUE,
-                `selected-text-format` = "count > 2"
-              )
+              selectize = TRUE
             ),
             div(
               style = "margin-bottom: 15px;",

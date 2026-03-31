@@ -3,13 +3,13 @@
 # Update UI elements based on reactive values
 observe({
   # Update cluster selectors with current cluster names
-  updatePickerInput(session, "cluster_name_selector", choices = rv$cluster_names)
+  updateSelectInput(session, "cluster_name_selector", choices = rv$cluster_names)
   updateSelectInput(session, "cluster_name_selector_analyze", choices = rv$cluster_names)
   updateSelectInput(session, "first_cluster_name_selector", choices = rv$cluster_names)
   updateSelectInput(session, "second_cluster_name_selector", choices = rv$cluster_names)
-  
-  # Update the delete cluster selector (using pickerInput)
-  updatePickerInput(session, "delete_cluster_selector", choices = rv$cluster_names)
+
+  # Update the delete cluster selector
+  updateSelectInput(session, "delete_cluster_selector", choices = rv$cluster_names)
   
   # Update orig.ident selector with unique values from orig.ident
   if(!is.null(rv$sample) && "orig.ident" %in% colnames(rv$sample@meta.data)) {

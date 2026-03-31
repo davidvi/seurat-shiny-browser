@@ -73,8 +73,8 @@ observeEvent(input$rename_button, {
     rv$cluster_names <- levels(Idents(rv$sample))
     
     # Update all cluster selectors
-    updatePickerInput(session, "cluster_name_selector", choices = rv$cluster_names)
-    updatePickerInput(session, "delete_cluster_selector", choices = rv$cluster_names)
+    updateSelectInput(session, "cluster_name_selector", choices = rv$cluster_names)
+    updateSelectInput(session, "delete_cluster_selector", choices = rv$cluster_names)
     updateSelectInput(session, "cluster_name_selector_analyze", choices = rv$cluster_names)
     updateSelectInput(session, "first_cluster_name_selector", choices = rv$cluster_names)
     updateSelectInput(session, "second_cluster_name_selector", choices = rv$cluster_names)
@@ -189,8 +189,8 @@ observeEvent(input$restore_cluster_button, {
       rv$cluster_names <- levels(Idents(rv$sample))
       
       # Update cluster selectors
-      updatePickerInput(session, "cluster_name_selector", choices = rv$cluster_names)
-      updatePickerInput(session, "delete_cluster_selector", choices = rv$cluster_names)
+      updateSelectInput(session, "cluster_name_selector", choices = rv$cluster_names)
+      updateSelectInput(session, "delete_cluster_selector", choices = rv$cluster_names)
       updateSelectInput(session, "cluster_name_selector_analyze", choices = rv$cluster_names)
       updateSelectInput(session, "first_cluster_name_selector", choices = rv$cluster_names)
       updateSelectInput(session, "second_cluster_name_selector", choices = rv$cluster_names)
@@ -266,7 +266,7 @@ observeEvent(input$delete_cluster_button, {
       
       # Update all cluster selectors
       updateSelectInput(session, "cluster_name_selector", choices = rv$cluster_names)
-      updatePickerInput(session, "delete_cluster_selector", choices = rv$cluster_names)
+      updateSelectInput(session, "delete_cluster_selector", choices = rv$cluster_names)
       updateSelectInput(session, "cluster_name_selector_analyze", choices = rv$cluster_names)
       updateSelectInput(session, "first_cluster_name_selector", choices = rv$cluster_names)
       updateSelectInput(session, "second_cluster_name_selector", choices = rv$cluster_names)
